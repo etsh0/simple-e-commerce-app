@@ -1,0 +1,25 @@
+.shop-card {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+.showPopup {
+    opacity: 1;
+    pointer-events: visible;
+}
+.shop-header-search-container.show {
+    opacity: 1;
+    pointer-events: visible;
+}
+.showPopupCart,
+.showPopupWishlist {
+    opacity: 1;
+    pointer-events: visible;
+}
+
+input,textarea {
+    border: 1px red solid;
+    padding: 10px;
+    border: 1px solid #bab8b8;
+}
+label {
+    margin-bottom: 10px;
+}
